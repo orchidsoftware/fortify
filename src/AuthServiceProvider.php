@@ -7,7 +7,7 @@ use Laravel\Fortify\Fortify;
 
 class AuthServiceProvider extends ServiceProvider
 {
-    public function boot()
+    public function boot(): void
     {
         if ($this->app->runningInConsole()) {
             $this->publishes([
