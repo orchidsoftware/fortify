@@ -1,5 +1,7 @@
 # Template for Fortify
 
+[![Coverage](https://raw.githubusercontent.com/orchidsoftware/fortify/master/.github/badges/coverage.svg)](https://github.com/orchidsoftware/fortify/actions/workflows/coverage.yml)
+
 ## Introduction
 
 Authentication scaffolding with [Laravel Orchid](https://github.com/orchidsoftware/platform) template. 
